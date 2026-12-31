@@ -1,22 +1,3 @@
-# IFTAF-Supplementary-Materials[README_Supplementary_GitHub.md](https://github.com/user-attachments/files/37046348/README_Supplementary_GitHub.md)
-# Supplementary Materials: Integrated Financial Transparency Assessment Framework (IFTAF)
-
-This repository archives the online supplementary materials accompanying the CSR2027 / Springer Proceedings manuscript:
-
-> **Expert Evaluation of an Integrated Financial Transparency Framework Followed by the ForensiScore Prototype**  
-> Ferangiz Abdurakhmonova (ORCID: `0009-0004-6238-190X`) & Harald Kitzmann (University of Tartu, Narva College; ORCID: `0000-0001-6085-6204`)
-
-## Repository Contents
-
-| File | Description |
-|---|---|
-| `FigA1_Uzbek_Pilot_Springer.png` *(File S2 / Fig. S1)* | High-resolution (300 dpi) 12-panel 2D trajectory plot across all six capitals with verified `[Min, Max]` bands and midpoint trajectories. |
-| `File_S3_Expert_Survey_Instrument.md` *(File S3)* | Complete English wording of the expert evaluation questionnaire (8 Likert-scale items and 5 open-ended prompts) and aggregated response distribution ($n = 5$). |
-
-## Data Ethics & Privacy Notice
-* The corporate partner from Uzbekistan is fully anonymized in accordance with the academic confidentiality agreement.
-* Raw Google Forms responses containing expert panel names, email addresses, and LinkedIn profiles are **not** published in compliance with research ethics and GDPR; only the blank survey instrument and aggregated item-level statistics ($n = 5$) are provided in File S3.
-
 # Online Supplementary Materials: Integrated Financial Transparency Assessment Framework (IFTAF)
 
 This repository provides the online supplementary materials accompanying the CSR2027 conference manuscript:
@@ -83,7 +64,3 @@ In the source summary tables, the central value was computed as the median of th
 * **Corporate pilot data:** In accordance with the confidentiality agreement with the partner enterprise in Uzbekistan, the underlying raw Excel workbooks are not publicly released. Anonymized summary statistics, audit records, and multi-panel trajectory plots are provided above.
 * **Expert evaluation responses:** In compliance with research ethics and GDPR, raw survey responses containing expert names, email addresses, and LinkedIn profiles are withheld; only the survey instrument and aggregated statistics (reported in the manuscript) are published.
 * **Related open-source prototype:** ForensiScore BBAPQ (v0.1.0) — https://github.com/ferangiz-abdurakhmonova/ForensiScore-BBAPQ
-
-
-## Related Open-Source Software
-* **ForensiScore BBAPQ (v0.1.0):** https://github.com/ferangiz-abdurakhmonova/ForensiScore-BBAPQ
