@@ -22,7 +22,7 @@ In the source summary tables, the central value was computed as the median of th
 | Social | $Q_{\mathrm{ch}}$ | 12.93–51.35 | 29.66 | 29.87 | 34.06 | Swapped Min/Max (2015, 2024) |
 | Social | $CSI$ | 62.14–96.46 | 79.44 | 77.82 | 80.87 | Clean monotonic order |
 | Social | $d_m$ | 0.080–0.469 | 0.197 | 0.326 | 0.266 | Swapped Min/Max (Jan-26) |
-| Intellectual | $Int.\,As.$ | 25,167–55,556 | 41,241 | 44,117 | 54,894 | Swapped Min/Max (2023) |
+| Intellectual | *Int. As.* | 25,167–55,556 | 41,241 | 44,117 | 54,894 | Swapped Min/Max (2023) |
 | Human | $W$ | 159.99–304.36 | 195.63 | 225.63 | 250.72 | Swapped Min/Max (2022) |
 | Human | $d_{ss35}$ | 0.235–0.701 | 0.265 | 0.447 | 0.620 | Swapped Min/Max (2015) |
 | Human | $I_{\mathrm{engag}}$ | 0.022–1.028 | 0.630 | 0.557 | 0.857 | Swapped (2018, 2024); flagged 0.022 & 1.028 |
